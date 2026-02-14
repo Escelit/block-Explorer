@@ -1,0 +1,65 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* background-color: var(--bg-main); */
+  padding: 1rem 5rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+  background: linear-gradient(45deg, orange, green);
+  background-clip: text;
+  color: transparent;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+a {
+  text-decoration: none;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+a:hover {
+  color: var(--accent);
+}
+a:active {
+  color: var(--accent-hover);
+}
+
+.menu {
+  display: none;
+  color: #ffa500;
+}
+
+@media screen and (width < 760px) {
+  nav {
+    display: inherit;
+  }
+  h1 {
+    margin-left: 0;
+  }
+  nav ul {
+    /* margin-left:  auto; */
+    text-align: right;
+    display: none;
+  }
+
+  ul li {
+    padding: 1rem;
+  }
+  .menu {
+    display: inherit;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 0.5rem;
+  }
+
+  .container {
+    padding: 0 0.5rem;
+  }
+}

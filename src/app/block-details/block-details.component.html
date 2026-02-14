@@ -1,0 +1,76 @@
+<main class="container">
+  <div class="page-header">
+    <div class="header-row">
+      <h1>Block Details</h1>
+      <span class="block-number">#{{ blockDetails().number }} </span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="detail-row">
+      <div class="label">Block Height</div>
+      <div class="value">
+        <strong> {{ blockDetails().number | number }} </strong>
+      </div>
+    </div>
+
+    <div class="detail-row">
+      <div class="label">Timestamp</div>
+      <div class="value">{{ blockDetails().timestamp | date: 'long' }}</div>
+    </div>
+
+    <div class="detail-row">
+      <div class="label">Transactions</div>
+      <div class="value">
+        <span class="badge"> {{ blockDetails().transactions?.length }} Transactions</span>
+        <span style="margin-left: 12px; color: var(--text-muted); font-size: 12px">
+          + 42 internal
+        </span>
+      </div>
+    </div>
+
+    <div class="detail-row">
+      <div class="label">Validated By</div>
+      <div class="value">
+        <a href="#"> {{ blockDetails().miner }}</a>
+      </div>
+    </div>
+
+    <div class="detail-row two-col">
+      <div>
+        <div class="label">Difficulty</div>
+        <div class="value">{{ blockDetails().difficulty }}</div>
+      </div>
+      <div>
+        <div class="label">Size</div>
+        <div class="value">{{ blockDetails().size }} bytes</div>
+      </div>
+    </div>
+
+    <div class="detail-row">
+      <div class="label">Gas Used / Limit</div>
+      <div class="value">
+        {{ blockDetails().gasUsed | number }} / {{ blockDetails().gasLimit | number }} ({{
+          blockDetails().gasUsagePercent
+        }}%)
+        <div class="progress-wrap">
+          <div class="progress-bg">
+            <div
+              class="progress-bar"
+              [style]="{
+                width: blockDetails().gasUsagePercent + '%',
+              }"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="detail-row">
+      <div class="label">Block Reward</div>
+      <div class="value">
+        <strong> {{ blockDetails().reward }} </strong>
+      </div>
+    </div>
+  </div>
+</main>

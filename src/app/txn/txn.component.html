@@ -1,0 +1,11 @@
+<div class="txn">
+  <div class="txn-title">
+    <h3 class="txn-number">{{ txn().truncatedTxnHash }}</h3>
+    <span> 12s ago </span>
+  </div>
+  <div class="validator">
+    <h3 class="label">from {{ txn().from }}</h3>
+    <span class="value"> To {{ txn().to }}</span>
+  </div>
+  <button class="txnreward">{{ txn().valueEth }}</button>
+</div>

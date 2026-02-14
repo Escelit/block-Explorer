@@ -1,0 +1,200 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.logo-icon {
+  width: 32px;
+  height: 32px;
+  background: var(--accent);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+}
+
+/* HEADER */
+.page-header {
+  margin-bottom: 32px;
+}
+
+.page-header h1 {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.hash {
+  font-family: monospace;
+  font-size: 13px;
+  color: var(--text-secondary);
+  word-break: break-all;
+}
+
+/* CARD */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+/* GRID DETAILS */
+.detail-row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 20px;
+  padding: 16px 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.detail-row:first-child {
+  border-top: none;
+}
+
+.label {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.value {
+  font-size: 14px;
+  word-break: break-all;
+}
+
+.value a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.value a:hover {
+  text-decoration: underline;
+}
+
+/* STATUS */
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(74, 222, 167, 0.15);
+  color: var(--accent);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Tablet (768px and below) */
+@media (max-width: 768px) {
+  .container {
+    max-width: 540px;
+    padding: 0 16px;
+  }
+
+  .page-header {
+    margin-bottom: 24px;
+  }
+
+  .page-header h1 {
+    font-size: 22px;
+    margin-bottom: 4px;
+  }
+
+  .hash {
+    font-size: 12px;
+  }
+
+  .card {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .detail-row {
+    grid-template-columns: 180px 1fr;
+    gap: 16px;
+    padding: 14px 0;
+  }
+}
+
+/* Mobile Large (576px and below) */
+@media (max-width: 576px) {
+  .logo {
+    gap: 8px;
+    font-size: 14px;
+  }
+
+  .logo-icon {
+    width: 28px;
+    height: 28px;
+    font-size: 14px;
+  }
+
+  .page-header h1 {
+    font-size: 20px;
+  }
+
+  .hash {
+    font-size: 11px;
+  }
+
+  .card {
+    padding: 12px;
+    border-radius: 10px;
+  }
+
+  .detail-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 12px 0;
+  }
+
+  .label {
+    font-size: 13px;
+    margin-bottom: 2px;
+  }
+
+  .value {
+    font-size: 14px;
+  }
+
+  .status {
+    padding: 3px 8px;
+    font-size: 11px;
+  }
+}
+
+/* Mobile Small (375px and below) */
+@media (max-width: 375px) {
+  .container {
+    padding: 0 12px;
+  }
+
+  .page-header h1 {
+    font-size: 18px;
+  }
+
+  .hash {
+    font-size: 10px;
+  }
+
+  .card {
+    padding: 10px;
+  }
+
+  .detail-row {
+    padding: 10px 0;
+  }
+
+  .label {
+    font-size: 12px;
+  }
+
+  .value {
+    font-size: 13px;
+    word-break: break-all;
+  }
+}

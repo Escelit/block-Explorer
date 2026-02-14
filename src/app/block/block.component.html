@@ -1,0 +1,11 @@
+<div class="block" (click)="goToDetailsPage()">
+  <div class="block-title">
+    <h3 class="block-number">{{ block().number }}</h3>
+    <span> {{ block().timestamp }}s ago </span>
+  </div>
+  <div class="validator">
+    <h3 class="label">{{ block().miner }}</h3>
+    <span class="value"> {{ block().transactions.length }} transactions </span>
+  </div>
+  <button class="block-reward">{{ block().reward }}</button>
+</div>

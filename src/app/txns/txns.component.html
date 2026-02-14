@@ -1,0 +1,14 @@
+<!-- <app-txn/> -->
+
+<div class="container">
+  <h2>Recent Transactions</h2>
+  <div class="list-title">
+    <h3>Txn Hash</h3>
+    <h3>From</h3>
+    <h3>View</h3>
+  </div>
+  
+  @for (txn of txns(); track $index) {
+    <app-txn [txn]="txn" />
+  }
+</div>

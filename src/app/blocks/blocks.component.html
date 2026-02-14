@@ -1,0 +1,12 @@
+<div>
+  <h2>Recent Blocks</h2>
+  <div class="list-title">
+    <h3>Block Height</h3>
+    <h3>miner</h3>
+    <h3>Block Reward</h3>
+  </div>
+  @for (block of blockLists(); track block) {
+    <app-block [block]="block" />
+  }
+</div>
+

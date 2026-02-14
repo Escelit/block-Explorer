@@ -1,0 +1,39 @@
+<main class="container">
+  <div class="page-header">
+    <h1>Transaction Details</h1>
+    <div class="hash">{{ hash() }}</div>
+  </div>
+
+  <div class="card">
+    <div class="detail-row">
+      <div class="label">Status</div>
+      <div class="value">
+        <span class="status">Success</span>
+      </div>
+    </div>
+
+    <div class="detail-row">
+      <div class="label">Block</div>
+      <div class="value">
+        <a [routerLink]="'/block/' + txnDetails()?.blockNumber">{{
+          txnDetails()?.blockNumber || '' | hexToDec
+        }}</a>
+      </div>
+    </div>
+
+    <div class="detail-row">
+      <div class="label">From</div>
+      <div class="value">{{ txnDetails()?.from }}</div>
+    </div>
+
+    <div class="detail-row">
+      <div class="label">To</div>
+      <div class="value">{{ txnDetails()?.to }}</div>
+    </div>
+
+    <div class="detail-row">
+      <div class="label">Value</div>
+      <div class="value"><strong>{{ txnDetails()?.value || '0' |hexToDec}} Eth</strong></div>
+    </div>
+  </div>
+</main>
